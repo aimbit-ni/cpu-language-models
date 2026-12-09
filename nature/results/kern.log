@@ -1,0 +1,11 @@
+KERN, bereit nach 3 s, {'breite': 128, 'mlp': 128, 'ausgabe': '512,512,98', 'sek': 60, 'schichten': 2, 'ctx': 512, 'batch': 128, 'lr': 0.006, 'lr_ein': 0.03, 'lr_aus': 0.003, 'lr_muon': 0.015, 'streuung': 0.02, 'kerne': 10, 'seed': 0, 'ausrichten': True, 'ids': 250000000, 'name': 'kern', 'tokens': 200000000.0, 'meldungen': 10}
+     10%    20.1 Mio. Tokens  Trainings-Loss 2.519     24 s
+     20%    40.1 Mio. Tokens  Trainings-Loss 2.055     50 s
+     30%    60.1 Mio. Tokens  Trainings-Loss 1.971     77 s
+     40%    80.1 Mio. Tokens  Trainings-Loss 1.931    105 s
+     50%   100.1 Mio. Tokens  Trainings-Loss 1.902    132 s
+     60%   120.1 Mio. Tokens  Trainings-Loss 1.880    158 s
+     70%   140.1 Mio. Tokens  Trainings-Loss 1.866    183 s
+     80%   160.1 Mio. Tokens  Trainings-Loss 1.850    210 s
+     90%   180.1 Mio. Tokens  Trainings-Loss 1.846    237 s
+kern: 200.0 Mio. Tokens in 265 s (1324 ns je Token), 0.24 Mio. feste Gewichte, 13.2 Mio. mit den Tabellen | Loss auf den 64 Testgeschichten 1.8283 (13,004 Ziele)

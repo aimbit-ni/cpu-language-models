@@ -1,0 +1,9 @@
+target/
+models/
+/data/
+__pycache__/
+.venv/
+.DS_Store
+*.swp
+*.dylib
+.pytest_cache/

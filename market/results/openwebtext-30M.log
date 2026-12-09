@@ -1,0 +1,42 @@
+Rules { ids: 30000000, from: 0, times: 1, marks: 6, room: 21, row_step: 0.04, profile_step: 0.07, topic_step: 0.05, trust_step: 0.1, office_step: 0.0005, even_step: 0.01, fade: 0.1, warm: 0.03, hold: 0.003, entry: 0.2, rent: 0.0001, pressure: 0.0002, missed: true, knocks: 3, sellers: 5, deals: 8, royalty: 0.3, offices: 8, grow: 0.03, watch: true, topic: true, traders: true, point: true, plus: 0, notes: 2, ahead: 1.0, hands: true, pause: 0.3, school: 0.2, wrap: false, send_away: false }
+{"prepared_s": 0.9}
+{"mark": 1, "ids": 4997120, "s": 19.6, "ids_per_s": 255378, "learning_loss": 5.6337, "heldout": 5.5580, "alone": 5.5681, "foreseen": [0.230, 0.483, 0.720], "edit": 0.2326, "first_32": 5.9960, "first_32_edit": 0.1941, "late": 5.5217, "awake": 6.1, "h": 0.183, "traders": 1311911, "richer_than_at_the_start": 259981, "opened": 1347935, "bankrupt": 36016}
+{"sizes_at": 1, "rounds": [{"question": [0.113, 0.54], "key": [0.092, 0.43], "answer": [0.092, 0.47], "before": [0.114, 0.72], "out": [0.067, 0.35], "office_in": [0.084, 0.36], "office_out": [0.043, 0.19]}]}
+{"mark": 2, "ids": 9994240, "s": 39.7, "ids_per_s": 248713, "learning_loss": 5.1817, "heldout": 5.3434, "alone": 5.3789, "foreseen": [0.240, 0.488, 0.728], "edit": 0.2526, "first_32": 5.7821, "first_32_edit": 0.1933, "late": 5.3069, "awake": 11.1, "h": 0.202, "traders": 1733714, "richer_than_at_the_start": 464108, "opened": 1892037, "bankrupt": 158315}
+{"sizes_at": 2, "rounds": [{"question": [0.134, 0.65], "key": [0.116, 0.63], "answer": [0.113, 0.52], "before": [0.145, 0.86], "out": [0.088, 0.46], "office_in": [0.091, 0.52], "office_out": [0.057, 0.31]}]}
+{"grown": 2, "places": 14009293, "loss": 5.0514, "gain_before": 0.0032}
+{"mark": 3, "ids": 14999552, "s": 62.0, "ids_per_s": 223563, "learning_loss": 5.0473, "heldout": 5.2034, "alone": 5.2375, "foreseen": [0.246, 0.496, 0.738], "edit": 0.2827, "first_32": 5.5765, "first_32_edit": 0.2325, "late": 5.1508, "awake": 10.9, "h": 0.208, "traders": 1972722, "richer_than_at_the_start": 592533, "opened": 2304396, "bankrupt": 331666}
+{"sizes_at": 3, "rounds": [{"question": [0.149, 0.88], "key": [0.138, 0.87], "answer": [0.128, 0.65], "before": [0.158, 1.10], "out": [0.103, 0.65], "office_in": [0.098, 0.60], "office_out": [0.066, 0.39]}, {"question": [0.083, 0.21], "key": [0.060, 0.21], "answer": [0.080, 0.20], "before": [0.061, 0.20], "out": [0.016, 0.07], "office_in": [0.084, 0.18], "office_out": [0.010, 0.04]}]}
+{"mark": 4, "ids": 19996672, "s": 94.0, "ids_per_s": 156266, "learning_loss": 4.9919, "heldout": 5.1078, "alone": 5.1457, "foreseen": [0.248, 0.496, 0.742], "edit": 0.2785, "first_32": 5.4551, "first_32_edit": 0.2091, "late": 5.0587, "awake": 12.3, "h": 0.223, "traders": 2065316, "richer_than_at_the_start": 670825, "opened": 2589663, "bankrupt": 524339}
+{"sizes_at": 4, "rounds": [{"question": [0.151, 0.88], "key": [0.141, 0.87], "answer": [0.132, 0.65], "before": [0.162, 1.11], "out": [0.106, 0.65], "office_in": [0.103, 0.64], "office_out": [0.071, 0.43]}, {"question": [0.073, 0.24], "key": [0.062, 0.27], "answer": [0.062, 0.21], "before": [0.063, 0.24], "out": [0.026, 0.10], "office_in": [0.073, 0.22], "office_out": [0.018, 0.08]}]}
+{"grown": 3, "places": 20013568, "loss": 4.9828, "gain_before": 0.0072}
+{"mark": 5, "ids": 24993792, "s": 138.2, "ids_per_s": 113067, "learning_loss": 4.9240, "heldout": 5.0683, "alone": 5.1101, "foreseen": [0.251, 0.498, 0.742], "edit": 0.2879, "first_32": 5.4642, "first_32_edit": 0.2092, "late": 5.0166, "awake": 16.4, "h": 0.233, "traders": 2093554, "richer_than_at_the_start": 714044, "opened": 2825515, "bankrupt": 731953}
+{"sizes_at": 5, "rounds": [{"question": [0.151, 0.89], "key": [0.143, 0.87], "answer": [0.135, 0.66], "before": [0.163, 1.12], "out": [0.108, 0.65], "office_in": [0.106, 0.65], "office_out": [0.074, 0.46]}, {"question": [0.072, 0.28], "key": [0.065, 0.34], "answer": [0.057, 0.20], "before": [0.065, 0.25], "out": [0.026, 0.10], "office_in": [0.071, 0.23], "office_out": [0.020, 0.09]}, {"question": [0.079, 0.25], "key": [0.058, 0.24], "answer": [0.069, 0.22], "before": [0.062, 0.23], "out": [0.017, 0.08], "office_in": [0.078, 0.19], "office_out": [0.012, 0.05]}]}
+{"grown": 4, "places": 26017721, "loss": 4.9299, "gain_before": -0.0364}
+{"mark": 6, "ids": 29999104, "s": 193.1, "ids_per_s": 91250, "learning_loss": 4.8900, "heldout": 5.0125, "alone": 5.0592, "foreseen": [0.255, 0.505, 0.752], "edit": 0.3102, "first_32": 5.4095, "first_32_edit": 0.2278, "late": 4.9626, "awake": 21.1, "h": 0.232, "traders": 2096998, "richer_than_at_the_start": 726830, "opened": 3045654, "bankrupt": 948648}
+{"sizes_at": 6, "rounds": [{"question": [0.150, 0.89], "key": [0.144, 0.87], "answer": [0.136, 0.66], "before": [0.163, 1.12], "out": [0.109, 0.65], "office_in": [0.107, 0.66], "office_out": [0.075, 0.47]}, {"question": [0.072, 0.27], "key": [0.067, 0.36], "answer": [0.056, 0.20], "before": [0.065, 0.25], "out": [0.025, 0.10], "office_in": [0.071, 0.24], "office_out": [0.022, 0.11]}, {"question": [0.079, 0.27], "key": [0.058, 0.23], "answer": [0.064, 0.20], "before": [0.064, 0.26], "out": [0.017, 0.07], "office_in": [0.076, 0.21], "office_out": [0.013, 0.06]}, {"question": [0.084, 0.19], "key": [0.059, 0.18], "answer": [0.079, 0.18], "before": [0.061, 0.19], "out": [0.009, 0.04], "office_in": [0.085, 0.17], "office_out": [0.006, 0.03]}]}
+{"speed": 1, "heldout_8_bits": 5.01327, "mean_difference_per_place": 0.06002, "prompt_us": 116840, "new_ids_us": 11372, "all_us": 128212}
+{"richest_1_percent_have": 0.799, "richest_10_percent_have": 0.961}
+{"origin": "always", "signals": 29947105, "asked": 4, "opened": 1, "there": 1, "money": 80608}
+{"origin": "found_ids", "signals": 216816670, "asked": 45180470, "opened": 480012, "there": 252573, "money": 787362}
+{"origin": "found_classes", "signals": 216816670, "asked": 31059019, "opened": 124271, "there": 39743, "money": 463229}
+{"origin": "pairs", "signals": 236231110, "asked": 86124341, "opened": 2399005, "there": 1787990, "money": 816502}
+{"origin": "watchers", "signals": 59894210, "asked": 3758228, "opened": 42365, "there": 16691, "money": 357396}
+{"attention": "loss", "with": 4.8117, "without": 5.5297}
+{"attention": "far", "round": 0, "head": 0, "nobody": 0.681, "up_to_4": 0.010, "up_to_16": 0.027, "up_to_128": 0.157, "further": 0.125}
+{"attention": "far", "round": 0, "head": 1, "nobody": 0.496, "up_to_4": 0.373, "up_to_16": 0.098, "up_to_128": 0.031, "further": 0.002}
+{"attention": "far", "round": 0, "head": 2, "nobody": 1.000, "up_to_4": 0.000, "up_to_16": 0.000, "up_to_128": 0.000, "further": 0.000}
+{"attention": "far", "round": 0, "head": 3, "nobody": 0.494, "up_to_4": 0.368, "up_to_16": 0.085, "up_to_128": 0.045, "further": 0.009}
+{"attention": "far", "round": 1, "head": 0, "nobody": 0.066, "up_to_4": 0.041, "up_to_16": 0.106, "up_to_128": 0.487, "further": 0.301}
+{"attention": "far", "round": 1, "head": 1, "nobody": 0.056, "up_to_4": 0.034, "up_to_16": 0.102, "up_to_128": 0.524, "further": 0.284}
+{"attention": "far", "round": 1, "head": 2, "nobody": 0.093, "up_to_4": 0.037, "up_to_16": 0.100, "up_to_128": 0.473, "further": 0.297}
+{"attention": "far", "round": 1, "head": 3, "nobody": 0.018, "up_to_4": 0.066, "up_to_16": 0.167, "up_to_128": 0.503, "further": 0.247}
+{"attention": "far", "round": 2, "head": 0, "nobody": 0.014, "up_to_4": 0.062, "up_to_16": 0.122, "up_to_128": 0.499, "further": 0.304}
+{"attention": "far", "round": 2, "head": 1, "nobody": 0.021, "up_to_4": 0.053, "up_to_16": 0.124, "up_to_128": 0.495, "further": 0.307}
+{"attention": "far", "round": 2, "head": 2, "nobody": 0.019, "up_to_4": 0.049, "up_to_16": 0.114, "up_to_128": 0.498, "further": 0.319}
+{"attention": "far", "round": 2, "head": 3, "nobody": 0.015, "up_to_4": 0.056, "up_to_16": 0.135, "up_to_128": 0.505, "further": 0.289}
+{"attention": "far", "round": 3, "head": 0, "nobody": 0.012, "up_to_4": 0.063, "up_to_16": 0.125, "up_to_128": 0.498, "further": 0.302}
+{"attention": "far", "round": 3, "head": 1, "nobody": 0.014, "up_to_4": 0.070, "up_to_16": 0.128, "up_to_128": 0.485, "further": 0.303}
+{"attention": "far", "round": 3, "head": 2, "nobody": 0.012, "up_to_4": 0.066, "up_to_16": 0.122, "up_to_128": 0.498, "further": 0.303}
+{"attention": "far", "round": 3, "head": 3, "nobody": 0.012, "up_to_4": 0.081, "up_to_16": 0.124, "up_to_128": 0.484, "further": 0.298}
+{"finished_s": 193.1}

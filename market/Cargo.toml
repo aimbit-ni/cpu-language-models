@@ -1,0 +1,28 @@
+[package]
+name = "market"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+license = "MIT"
+description = "Proof of concept: a language model built as a market of traders, trained on the CPU"
+
+# The library holds everything. The program that learns is a small main.rs on top of it, and Python loads the library for the answers (market.py).
+[lib]
+name = "market_lib"
+crate-type = ["rlib", "cdylib"]
+
+[[bin]]
+name = "market"
+path = "src/main.rs"
+test = false
+
+# How many numbers a thought has: 128, narrow 64, wide 256.
+[features]
+narrow = []
+wide = []
+
+[profile.release]
+opt-level = 3
+debug = false
+lto = true
+codegen-units = 1

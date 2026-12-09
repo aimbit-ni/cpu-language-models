@@ -1,0 +1,8 @@
+NETZ ALLEIN, {'varianten': ['wald=zustand:zustand:39,39+paar:vor:39,39+paar:zustand:39,39+zustand:vor:39,39 kraft=0.5 kraft1=0.5 kraft0=0.5 streck=0.5 lern=1 k=1e4'], 'kern': 'kern', 'tokens': 60000000.0, 'batch': 2048, 'ordnen': 20, 'ab': 250000000, 'alle': 0, 'kerne': 10, 'name': 'reaktor'}
+Kern: 0.24 Mio. feste Gewichte, dev 1.9508
+== wald=zustand:zustand:39,39+paar:vor:39,39+paar:zustand:39,39+zustand:vor:39,39 kraft=0.5 kraft1=0.5 kraft0=0.5 streck=0.5 lern=1 k=1e4 | dazu 103.0 Mio. feste Gewichte, je Token benutzt 0.342 Mio. (mit Kern)
+dev 1.7386 (Kern 1.9508) | 59.8 Mio. Tokens, Trainings-Loss zuletzt 1.6588, 966 ns je Token mit allem außer der Messung | gereift je Block 7.1 6.1 6.4 7.2, je Obergruppe 10.0 9.9 9.9 10.0, gescheitert 0, k gelernt auf 41.13/1.25 23.66/1.09 47.40/1.31 42.80/1.63, Verlängerung zuletzt -3.34/+0.01 -2.41/-0.07 -13.85/-0.07 -3.49/-0.07
+  Zeit, ns je Token (Wand): Kern und Merkmale 132, Wahl und Blöcke anwenden 180, Ausgabe 525, Einlagern und Reifen 126, Schluss 2, Rest 0 | Last 21.2
+TESTGESCHICHTEN: Loss 1.6018 auf 13,004 Zielen
+als Keimwald: Testgeschichten 1.6018, 100.7 Mio. feste Gewichte, je Token benutzt 0.342 Mio.
+gespeichert als reaktor
