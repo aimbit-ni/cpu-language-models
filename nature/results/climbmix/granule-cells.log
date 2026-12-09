@@ -1,0 +1,9 @@
+NETZ ALLEIN, {'vom': 'kern', 'fest': 1, 'schichten': 2, 'baenke': '-,32x4', 'gruppen': 32, 'tokens': 60000000.0, 'batch': 128, 'kerne': 10, 'k0': 4000, 'k1': 100, 'rho': 1.0, 'daempfung': 0.1, 'ausklang': 0.5, 'an': 0.0, 'neu': 6000000.0, 'lr_teil': 1.0, 'zufall': 0, 'ab_datei': 10, 'meldungen': 3, 'mlp': 128, 'breite': 128, 'variante': ['k1=30', 'k1=0'], 'grenze': 170.0}
+     20.0 Mio. Tokens, Trainings-Loss 4.4708
+     40.0 Mio. Tokens, Trainings-Loss 4.4081
+     60.0 Mio. Tokens, Trainings-Loss 4.4841
+k1=30: dev 1.3755 | 537.09 Mio. feste Gewichte, je Token benutzt 0.228 | Zellen benutzt 100% | 1175 ns je Token Schritt, 1192 mit allem, kleines Netz im selben Lauf 872 (Verhältnis 1.35), Last 209
+     20.0 Mio. Tokens, Trainings-Loss 4.4616
+     40.0 Mio. Tokens, Trainings-Loss 4.4052
+     60.0 Mio. Tokens, Trainings-Loss 4.4816
+k1=0: dev 1.3744 | 537.09 Mio. feste Gewichte, je Token benutzt 0.228 | Zellen benutzt 100% | 1237 ns je Token Schritt, 1249 mit allem, kleines Netz im selben Lauf 898 (Verhältnis 1.38), Last 221

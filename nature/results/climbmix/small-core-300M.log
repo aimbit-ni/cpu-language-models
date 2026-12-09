@@ -1,0 +1,14 @@
+# 8.12.2026, 22:38 bis 22:43, Code: idee/03-keimzentrum, Commit 4f2799c (Marke stand-keimwald-1.293)
+# python3 -m training.keimwald --tokens 300e6 --messen 6 --pruef "n0:35,36+v0>1:35,36+v1:35,36+n0>1:35,36;ziel=46000;teilen=4,6,8,9;plan=2,2,3,4,5,6,8,10,14,18,20,22,26,28,30,30"
+== n0:35,36+v0>1:35,36+v1:35,36+n0>1:35,36;ziel=46000;teilen=4,6,8,9;plan=2,2,3,4,5,6,8,10,14,18,20,22,26,28,30,30
+  83.2 Mio. feste Gewichte am Anfang, je Token benutzt 0.239 Mio. (mit Kern), 16 Runden, Kraft 0.20, geordnet in 5 s
+  Runde   2,     5 Mio. Tokens, Trainings-Loss 4.4886, gescheitert 0 | dev 1.3678, Blöcke 1260+1260+1260+1260, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0006 0.0010 0.0008 0.0006
+  Runde   4,    14 Mio. Tokens, Trainings-Loss 4.4335, gescheitert 0 | dev 1.3559, Blöcke 2392+1802+1779+2359, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0025 0.0030 0.0020 0.0023
+  Runde   6,    29 Mio. Tokens, Trainings-Loss 4.3917, gescheitert 0 | dev 1.3428, Blöcke 4202+2563+2393+4055, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0004 0.0016 -0.0009 0.0001
+  Runde   8,    53 Mio. Tokens, Trainings-Loss 4.3506, gescheitert 0 | dev 1.3283, Blöcke 8011+3721+3463+7791, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0011 0.0039 0.0017 0.0010
+  Runde  10,    95 Mio. Tokens, Trainings-Loss 4.3247, gescheitert 0 | dev 1.3135, Blöcke 14567+5182+4825+14286, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0000 0.0045 0.0020 0.0000
+  Runde  12,   150 Mio. Tokens, Trainings-Loss 4.2585, gescheitert 0 | dev 1.2955, Blöcke 14567+5182+4825+14286, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0037 0.0110 0.0059 0.0030
+  Runde  14,   221 Mio. Tokens, Trainings-Loss 4.2208, gescheitert 0 | dev 1.2864, Blöcke 14567+5182+4825+14286, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0057 0.0146 0.0081 0.0045
+  Runde  16,   300 Mio. Tokens, Trainings-Loss 4.1966, gescheitert 0 | dev 1.2805, Blöcke 14567+5182+4825+14286, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0078 0.0185 0.0103 0.0063
+  FERTIG n0:35,36+v0>1:35,36+v1:35,36+n0>1:35,36;ziel=46000;teilen=4,6,8,9;plan=2,2,3,4,5,6,8,10,14,18,20,22,26,28,30,30: dev 1.2805, 641.7 Mio. feste Gewichte, je Token benutzt 0.363 Mio. | mit allem 896 ns je Token (lesen 592 = Kern 121 + Wahl 117 + Anwenden 141 + Ausgabe 211, Summen 221, ausrechnen 83; ohne Zwischenmessung, ohne Ordnen), Speicher bisher höchstens 23.3 GB
+  PRÜFTEXT n0:35,36+v0>1:35,36+v1:35,36+n0>1:35,36;ziel=46000;teilen=4,6,8,9;plan=2,2,3,4,5,6,8,10,14,18,20,22,26,28,30,30: 1.2931 Bits pro Byte

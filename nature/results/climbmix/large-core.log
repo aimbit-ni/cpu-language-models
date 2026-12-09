@@ -1,0 +1,31 @@
+NETZ ALLEIN, von null an, {'varianten': ['batch=20,ende=0.15,sub=0.5,gru=0.5,halb=3,mitte=1'], 'tokens': 1000000000.0, 'sek': 0, 'name': 'gross1000', 'seed': 0, 'breite': 384, 'mlp': 1024, 'schichten': 4, 'kerne': 10, 'zwischen': 100000000.0, 'grenze': 170}
+  Zwischenstand 100 Mio. Tokens, 715 s, Trainings-Loss 4.238, dev 1.3061
+  Zwischenstand 200 Mio. Tokens, 1431 s, Trainings-Loss 4.113, dev 1.2652
+  Zwischenstand 300 Mio. Tokens, 2146 s, Trainings-Loss 4.032, dev 1.2448
+  Zwischenstand 400 Mio. Tokens, 2861 s, Trainings-Loss 4.005, dev 1.2299
+  Zwischenstand 500 Mio. Tokens, 3579 s, Trainings-Loss 3.943, dev 1.2185
+  Zwischenstand 600 Mio. Tokens, 4294 s, Trainings-Loss 3.950, dev 1.2091
+  Zwischenstand 700 Mio. Tokens, 5010 s, Trainings-Loss 3.905, dev 1.2026
+  Zwischenstand 800 Mio. Tokens, 5725 s, Trainings-Loss 3.882, dev 1.1952
+  Zwischenstand 900 Mio. Tokens, 6440 s, Trainings-Loss 3.875, dev 1.1908
+  Zwischenstand 1000 Mio. Tokens, 7155 s, Trainings-Loss 3.850, dev 1.1875
+384/1024/4 (3.44 Mio. feste Gewichte, alle benutzt) batch=20,ende=0.15,sub=0.5,gru=0.5,halb=3,mitte=1 1000 Mio. Tokens, 97657 Schritte, 7155 s | dev 1.1875, Mittel der Gewichte 1.1840 | Trainings-Loss am Ende 3.868 | 7155 ns je Token, Mitteln 16, Last 11
+gespeichert: training/chat_base_gross1000.pt, dev 1.1840
+
+== n0:13,13+v0>1:13,13+v1:13,13+n0>1:13,13;ziel=6000;teilen=4,6,8,9;plan=8,8,8,8,10,12,14,16,18,18,20,20,20,20,20,20;teil=1
+  100.0 Mio. feste Gewichte am Anfang, je Token benutzt 4.070 Mio. (mit Kern), 16 Runden, Kraft 0.20, geordnet in 35 s
+  Runde   2,    13 Mio. Tokens, Trainings-Loss 3.8778, gescheitert 0 | dev 1.1941, Blöcke 169+169+169+169, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0002 0.0005 -0.0000 0.0001
+  Runde   4,    27 Mio. Tokens, Trainings-Loss 3.9156, gescheitert 0 | dev 1.2036, Blöcke 282+262+238+266, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0011 0.0017 0.0000 -0.0001
+  Runde   6,    45 Mio. Tokens, Trainings-Loss 4.5642, gescheitert 0 | dev 1.2231, Blöcke 483+406+364+457, Gewinn der Blöcke gegen ihre Mütter (nats je Token) -0.3071 -0.1867 -0.1662 -0.1967
+  Runde   8,    70 Mio. Tokens, Trainings-Loss 3.9621, gescheitert 0 | dev 1.1914, Blöcke 880+637+572+828, Gewinn der Blöcke gegen ihre Mütter (nats je Token) -0.0054 -0.0050 -0.0197 -0.0016
+  Runde  10,   100 Mio. Tokens, Trainings-Loss 3.9675, gescheitert 0 | dev 1.2021, Blöcke 1482+977+875+1389, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0000 -0.0013 0.0004 0.0000
+  Runde  12,   133 Mio. Tokens, Trainings-Loss 3.8617, gescheitert 0 | dev 1.1742, Blöcke 1482+977+875+1389, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0013 0.0035 0.0019 0.0008
+  Runde  14,   166 Mio. Tokens, Trainings-Loss 3.8400, gescheitert 0 | dev 1.1706, Blöcke 1482+977+875+1389, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0026 0.0064 0.0039 0.0015
+  Runde  16,   200 Mio. Tokens, Trainings-Loss 3.8163, gescheitert 0 | dev 1.1672, Blöcke 1482+977+875+1389, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0027 0.0091 0.0046 0.0015
+  FERTIG n0:13,13+v0>1:13,13+v1:13,13+n0>1:13,13;ziel=6000;teilen=4,6,8,9;plan=8,8,8,8,10,12,14,16,18,18,20,20,20,20,20,20;teil=1: dev 1.1672, 698.3 Mio. feste Gewichte, je Token benutzt 4.189 Mio. | mit allem 3809 ns je Token (lesen 2586 = Kern 1618 + Wahl 137 + Anwenden 378 + Ausgabe 449, Summen 1005, ausrechnen 218; ohne Zwischenmessung, ohne Ordnen), Speicher bisher höchstens 32.2 GB
+  PRÜFTEXT n0:13,13+v0>1:13,13+v1:13,13+n0>1:13,13;ziel=6000;teilen=4,6,8,9;plan=8,8,8,8,10,12,14,16,18,18,20,20,20,20,20,20;teil=1: 1.1780 Bits pro Byte
+  gespeichert als gross700
+
+NETZ ALLEIN          fest Mio.  je Token Tab. Mio. Mrd. Tok.    min     auf Bits/B.    CORE ARC-Easy ARC-Chal     MMLU    GSM8K
+gross1000 / gross1000      3.44      3.44         -      1.00    119  M1 Max   1.196  0.0496    26.6%    26.0%    26.9%     1.1%
+gross700 / gross700     701.71      4.19         -      1.20    132  M1 Max   1.178  0.0516    25.0%    24.1%    26.8%     0.4%

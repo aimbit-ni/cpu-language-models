@@ -80,11 +80,31 @@ The germinal forest, seed 1, not picked. The beginning was given: *Once upon a t
 
 The sentences sound like a story, and the fox and the owl stay in it. What happens makes little sense.
 
+## More weights on TinyStories
+
+The forest in 3 sizes behind the same core (1.828 alone), each with 60 million tokens for the blocks, 1 run each. The time per token counts everything:
+reading, the core, choosing, applying, the output, the sums and solving.
+
+| Stored weights | Used per token | Time per token | Wall clock of the forest | Loss on 64 unseen stories | Log |
+| ---: | ---: | ---: | ---: | ---: | --- |
+| 29.4 million | 0.34 million | 930 ns | 69 s | 1.646 | [log](results/sizes/wald-29M.log) |
+| 90.2 million | 0.36 million | 982 ns | 73 s | 1.594 | [log](results/sizes/wald-90M.log) |
+| 247 million | 0.40 million | 1,124 ns | 82 s | 1.567 | [log](results/sizes/wald-247M.log) |
+
+- **8.4 times as many weights cost 21% more time per token.** The load on the Mac rose from about 28 to 64 during the 3 runs, so the larger sizes were timed
+  under more load.
+- **Each size is better, by less each time:** about 3 times the weights gave 0.052, the next 3 times 0.027.
+- The 90 million forest is the one of the results above with the same settings. The 2 runs gave 1.594 and 1.591.
+- **The smallest size broke off.** A forest of about 10 million weights had NaN after 19 million tokens ([log](results/sizes/wald-10M-nan.log)). On web text
+  the same size worked. The cause is not found.
+
 ## More weights on web text
 
-The [first highlight](../README.md#a-large-memory-that-is-solved-not-learned) of the main README comes from these runs on ClimbMix, in the earlier project.
+The web text part of the [first highlight](../README.md#a-large-memory-that-is-solved-not-learned) of the main README comes from these runs on ClimbMix,
+in the earlier project. Their logs are in [results/climbmix](results/climbmix).
 The germinal forest at several sizes, each behind a frozen core, 60 million tokens for the blocks, 1 run each. Bits per byte on the dev file, lower is
-better. The ns per token count everything: reading, the core, choosing, applying, the output, the sums and solving. Other jobs ran on the machine, so the times are rough.
+better. The ns per token count everything: reading, the core, choosing, applying, the output, the sums and solving. Other jobs ran on the machine,
+so the times are rough.
 
 | Core | Stored weights | Used per token | Bits per byte | ns per token |
 | --- | ---: | ---: | ---: | ---: |
@@ -104,8 +124,8 @@ better. The ns per token count everything: reading, the core, choosing, applying
 - **Large core.** Behind a core of width 384 with 4 layers (3.44 million weights, 1 billion tokens), a forest of 698 million weights learned from 200 million
   more tokens. Together 702 million stored weights, 4.19 million used per token. On the test file 1.178 bits per byte, the core alone 1.196. The blocks took
   3,809 ns per token, the core 7,155 ns. For comparison, nanochat (d24, 730 million weights) reaches 0.718.
-- The logs of these runs and the code of the wide and the large core are not in this repository. The code of the forest is the one in this folder,
-  adapted to TinyStories.
+- The code of the wide and the large core is not in this repository, so these runs cannot be repeated from here. The code of the forest is the one in
+  this folder, adapted to TinyStories.
 
 ## How the 2 forests work
 
@@ -158,7 +178,8 @@ of the C code against PyTorch and that no block sees later tokens.
 - **The code speaks German.** Names and comments are in German, as the code was written (`kern` = core, `wald` = forest, `keim` = germ, `reaktor` = reactor,
   `ausgerechnet` = solved, `Rang` = position of a token in the output order). The text in this folder is in English.
 - **Only Macs with an Apple chip,** for the same reasons as the market: Accelerate and undocumented matrix instructions of the CPU.
-- **Small blocks for a short run:** the large forests (over 600 million numbers) need about 24 GB of memory and were not run on TinyStories.
+- **Memory:** the forest of 247 million weights needed about 13 GB. The forests of over 600 million weights on web text needed about 24 GB and were not
+  run on TinyStories.
 - **Speed was not measured on TinyStories.** The ns per token on the idea pages come from ClimbMix runs with other jobs on the machine.
 - **A crash at exit in the tests:** all 45 tests pass, but in about 1 of 6 runs of the whole test suite Python then aborts while it cleans up at exit. Each
   test folder alone never did in 45 runs, and no training run ever stopped like this. The cause is not found.

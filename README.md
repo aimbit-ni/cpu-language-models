@@ -5,6 +5,9 @@ instead of a formula: a stock exchange, an immune system, a nuclear reactor.
 
 Everything here is a **proof of concept**: ideas to look at, run and take apart, not models for a product.
 
+**Only for Macs with an Apple chip.** The code uses Apple's Accelerate library and undocumented matrix instructions of the CPU, so it does not build on x86
+or Linux. It has only been tested on an M1 Max.
+
 ## Highlights
 
 ### A large memory that is solved, not learned
@@ -13,26 +16,36 @@ The [germinal forest](nature) puts a large memory behind a small network. The sm
 numbers, and every token uses 4 of them, picked by the state of the network and by the last 2 tokens. A block is not learned in many small gradient steps. It
 is computed directly by least squares from sums over the tokens it has seen, a few times per run.
 
-| | A dense network like GPT-2 | Germinal forest |
-| --- | --- | --- |
-| Weights used per token | all of them | 4.19 million of 702 million |
-| 6.5 times as many weights | 6.5 times the time per token | 63% more time per token |
-| How the weights learn | in many small gradient steps | solved directly, a few times per run |
+So more weights cost little time. In a dense network like GPT-2 every token uses all weights, and 8 times the weights cost 8 times the time. Here, on
+TinyStories with the commands in this repository:
 
-This is what made more weights pay off. Behind the same small network and on the same 60 million tokens of web text, a memory of 537 million weights learned
-in gradient steps gained 0.014 bits per byte. The germinal forest with 619 million weights gained 0.081. With 300 million tokens it learned 642 million
-weights at 896 ns per token.
+| Stored weights | Used per token | Time per token | Loss on 64 unseen stories |
+| ---: | ---: | ---: | ---: |
+| 29 million | 0.34 million | 930 ns | 1.646 |
+| 90 million | 0.36 million | 982 ns | 1.594 |
+| 247 million | 0.40 million | 1,124 ns | 1.567 |
+
+8.4 times as many weights cost 21% more time per token, and each size is better than the one before. The small network is the same in all 3 (1.828 alone),
+and the blocks learned from 60 million more tokens. 1 run each, [logs](nature/results/sizes). The load on the Mac rose during the 3 runs, which works against
+the larger ones.
+
+The same held in larger runs on web text (ClimbMix, [logs](nature/results/climbmix), the code of the larger networks is not in this repository):
+
+- **Large network** (width 384, 4 layers, about 2.2 hours in all): 702 million weights stored, 4.19 million used per token.
+- **Wide network:** 6.5 times as many weights (95 to 621 million) cost 63% more time per token.
+- **Solved against learned:** behind the same small network and on the same 60 million tokens, a memory of 537 million weights learned in gradient steps
+  gained 0.014 bits per byte. The germinal forest with 619 million weights gained 0.081.
 
 Using only some of the weights for each token is not new: mixture of experts does it, and so do large memories like [Engram](https://arxiv.org/abs/2601.07372),
 [STEM](https://arxiv.org/abs/2601.10639) and [Memory Layers](https://arxiv.org/abs/2412.09764). But all of them learn by backpropagation. Least squares on
 top of a fixed network is old too, reservoir computing does it. A memory of hundreds of millions of weights for language, solved this way, is something we
-have not found elsewhere. [Numbers and how they were measured](nature/README.md#more-weights-on-web-text).
+have not found elsewhere. [Numbers and how they were measured](nature/README.md#more-weights-on-tinystories).
 
-### A language model in 6 minutes on a laptop CPU
+### Children's stories in 6 minutes on a laptop CPU
 
-With 3 commands from this repository, the germinal forest learns from random numbers on the CPU of an M1 Max. After 364 s it has a loss of 1.591 on 64
-children's stories it has never seen. TinyStories-1M, a released small transformer, has 1.956 on the same stories, while our model stores about 30 times as
-many numbers. Given the beginning, it writes on (not picked):
+This is the run to repeat first, everything for it is in this repository. With 3 commands the germinal forest learns from random numbers on the CPU of an
+M1 Max. After 364 s it has a loss of 1.591 on 64 children's stories it has never seen. TinyStories-1M, a released small transformer, has 1.956 on the
+same stories, while our model stores about 30 times as many numbers. Given the beginning, it writes on (not picked):
 
 > Once upon a time there was a little fox who lived near a barn. He loved to eat, catch fish. One day the little fox was looking for his friends running
 > fast and independent.
@@ -88,7 +101,8 @@ not changed for these stories. Every number is 1 run.
   in part, 7 do not. [Each has a page](nature) with its numbers, including what failed.
 - **The parts that gave the ideas their names brought little.** In the market the traders add 0.09. In the forests, selection, splitting and maturing hardly
   mattered. What carried almost everything was the way a token picks its block: with a random block, about 3% of the gain is left.
-- **More weights bring less and less.** In the forest, the step from 95 to 621 million weights gave 0.009 bits per byte. The time stays low, the gain gets small.
+- **More weights bring less and less.** On TinyStories each step to about 3 times the weights gave half as much as the one before (0.052, then 0.027).
+  On web text the step from 95 to 621 million weights gave 0.009 bits per byte. The time stays low, the gain gets small.
 
 More architectures will follow.
 
@@ -106,7 +120,8 @@ nature/              12 ideas from nature, 2 of them with code
 The architectures share the data and the test, but no code. So a change to one of them cannot break the results of another. Every architecture brings
 a README, the log of its run and the command that repeats it. Ideas that failed are welcome too, as long as it says so.
 
-To start, prepare the data once (2.2 GB download), then go on in the README of the architecture:
+To start, prepare the data once (2.2 GB download, this part also runs outside a Mac). Then begin with the germinal forest on TinyStories, it is the
+complete set of code, commands and logs ([Run it](nature/README.md#run-it)):
 
 ```sh
 python3 -m venv .venv && . .venv/bin/activate && pip install -r requirements.txt

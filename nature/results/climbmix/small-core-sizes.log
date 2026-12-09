@@ -1,0 +1,35 @@
+== n0:12,13+v0>1:12,13+v1:12,13+n0>1:12,13;plan=2,2,3,4,5,6,8,10,14,18,20,22,26,28,30,30
+  10.3 Mio. feste Gewichte am Anfang, je Token benutzt 0.215 Mio. (mit Kern), 16 Runden, Kraft 0.20, geordnet in 6 s
+  Runde   5,     4 Mio. Tokens, Trainings-Loss 4.4952, gescheitert 0 | dev 1.3713, Blöcke 156+156+156+156, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0031 0.0034 0.0025 0.0018
+  Runde  10,    19 Mio. Tokens, Trainings-Loss 4.4440, gescheitert 0 | dev 1.3587, Blöcke 156+156+156+156, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0066 0.0076 0.0057 0.0044
+  Runde  15,    52 Mio. Tokens, Trainings-Loss 4.4248, gescheitert 0 | dev 1.3524, Blöcke 156+156+156+156, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0091 0.0096 0.0068 0.0051
+  Runde  16,    60 Mio. Tokens, Trainings-Loss 4.4169, gescheitert 0 | dev 1.3516, Blöcke 156+156+156+156, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0098 0.0101 0.0073 0.0054
+  FERTIG n0:12,13+v0>1:12,13+v1:12,13+n0>1:12,13;plan=2,2,3,4,5,6,8,10,14,18,20,22,26,28,30,30: dev 1.3516, 10.3 Mio. feste Gewichte, je Token benutzt 0.215 Mio. | mit allem 766 ns je Token (lesen 573 = Kern 153 + Wahl 71 + Anwenden 98 + Ausgabe 249, Summen 179, ausrechnen 14; ohne Zwischenmessung, ohne Ordnen), Speicher bisher höchstens 4.8 GB
+== n0:12,13+v0>1:12,13+v1:12,13+n0>1:12,13;wuerfel=1;plan=2,2,3,4,5,6,8,10,14,18,20,22,26,28,30,30
+  10.3 Mio. feste Gewichte am Anfang, je Token benutzt 0.215 Mio. (mit Kern), 16 Runden, Kraft 0.20, geordnet in 7 s
+  Runde   5,     4 Mio. Tokens, Trainings-Loss 4.5554, gescheitert 0 | dev 1.3891, Blöcke 156+156+156+156, Gewinn der Blöcke gegen ihre Mütter (nats je Token) -0.0001 0.0000 0.0000 0.0000
+  Runde  10,    19 Mio. Tokens, Trainings-Loss 4.5393, gescheitert 0 | dev 1.3879, Blöcke 156+156+156+156, Gewinn der Blöcke gegen ihre Mütter (nats je Token) -0.0000 -0.0000 -0.0000 -0.0000
+  Runde  15,    52 Mio. Tokens, Trainings-Loss 4.5381, gescheitert 0 | dev 1.3876, Blöcke 156+156+156+156, Gewinn der Blöcke gegen ihre Mütter (nats je Token) -0.0000 -0.0000 -0.0000 -0.0000
+  Runde  16,    60 Mio. Tokens, Trainings-Loss 4.5336, gescheitert 0 | dev 1.3875, Blöcke 156+156+156+156, Gewinn der Blöcke gegen ihre Mütter (nats je Token) -0.0000 -0.0000 -0.0000 -0.0000
+  FERTIG n0:12,13+v0>1:12,13+v1:12,13+n0>1:12,13;wuerfel=1;plan=2,2,3,4,5,6,8,10,14,18,20,22,26,28,30,30: dev 1.3875, 10.3 Mio. feste Gewichte, je Token benutzt 0.215 Mio. | mit allem 719 ns je Token (lesen 516 = Kern 154 + Wahl 7 + Anwenden 96 + Ausgabe 256, Summen 185, ausrechnen 18; ohne Zwischenmessung, ohne Ordnen), Speicher bisher höchstens 5.7 GB
+== n0:4,5+v0>1:4,5+v1:4,5+n0>1:4,5;ziel=624;teilen=4,6,8,9;plan=2,2,3,4,5,6,8,10,14,18,20,22,26,28,30,30
+  1.3 Mio. feste Gewichte am Anfang, je Token benutzt 0.207 Mio. (mit Kern), 16 Runden, Kraft 0.20, geordnet in 6 s
+  Runde   5,     4 Mio. Tokens, Trainings-Loss 4.5242, gescheitert 0 | dev 1.3907, Blöcke 34+40+30+30, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0003 0.0000 0.0004 0.0003
+  Runde  10,    19 Mio. Tokens, Trainings-Loss 4.4936, gescheitert 0 | dev 1.3708, Blöcke 143+184+96+178, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0005 0.0012 0.0004 0.0000
+  Runde  15,    52 Mio. Tokens, Trainings-Loss 4.4299, gescheitert 0 | dev 1.3530, Blöcke 143+184+96+178, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0076 0.0098 0.0048 0.0059
+  Runde  16,    60 Mio. Tokens, Trainings-Loss 4.4189, gescheitert 0 | dev 1.3518, Blöcke 143+184+96+178, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0088 0.0112 0.0047 0.0069
+  FERTIG n0:4,5+v0>1:4,5+v1:4,5+n0>1:4,5;ziel=624;teilen=4,6,8,9;plan=2,2,3,4,5,6,8,10,14,18,20,22,26,28,30,30: dev 1.3518, 9.9 Mio. feste Gewichte, je Token benutzt 0.224 Mio. | mit allem 644 ns je Token (lesen 479 = Kern 122 + Wahl 59 + Anwenden 84 + Ausgabe 211, Summen 153, ausrechnen 11; ohne Zwischenmessung, ohne Ordnen), Speicher bisher höchstens 6.8 GB
+== n0:35,36+v0>1:35,36+v1:35,36+n0>1:35,36;ziel=46000;teilen=4,6,8,9;plan=2,2,3,4,5,6,8,10,14,18,20,22,26,28,30,30
+  83.2 Mio. feste Gewichte am Anfang, je Token benutzt 0.239 Mio. (mit Kern), 16 Runden, Kraft 0.20, geordnet in 6 s
+  Runde   5,     4 Mio. Tokens, Trainings-Loss 4.4839, gescheitert 0 | dev 1.3673, Blöcke 2096+1703+1648+1968, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0001 0.0005 0.0007 0.0002
+  Runde  10,    19 Mio. Tokens, Trainings-Loss 4.3883, gescheitert 0 | dev 1.3376, Blöcke 14122+5067+4903+13396, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0000 0.0029 0.0013 0.0000
+  Runde  15,    52 Mio. Tokens, Trainings-Loss 4.2913, gescheitert 0 | dev 1.3107, Blöcke 14122+5067+4903+13396, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0032 0.0107 0.0052 0.0026
+  Runde  16,    60 Mio. Tokens, Trainings-Loss 4.2695, gescheitert 0 | dev 1.3076, Blöcke 14122+5067+4903+13396, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0039 0.0124 0.0063 0.0033
+  FERTIG n0:35,36+v0>1:35,36+v1:35,36+n0>1:35,36;ziel=46000;teilen=4,6,8,9;plan=2,2,3,4,5,6,8,10,14,18,20,22,26,28,30,30: dev 1.3076, 619.0 Mio. feste Gewichte, je Token benutzt 0.358 Mio. | mit allem 1263 ns je Token (lesen 638 = Kern 137 + Wahl 122 + Anwenden 146 + Ausgabe 230, Summen 239, ausrechnen 386; ohne Zwischenmessung, ohne Ordnen), Speicher bisher höchstens 23.7 GB
+== n0:13,13+v0>1:13,13+v1:13,13+n0>1:13,13;ziel=6084;teilen=4,6,8,9;plan=2,2,3,4,5,6,8,10,14,18,20,22,26,28,30,30
+  11.2 Mio. feste Gewichte am Anfang, je Token benutzt 0.216 Mio. (mit Kern), 16 Runden, Kraft 0.20, geordnet in 6 s
+  Runde   5,     4 Mio. Tokens, Trainings-Loss 4.5000, gescheitert 0 | dev 1.3740, Blöcke 307+280+273+297, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0001 0.0002 0.0003 0.0001
+  Runde  10,    19 Mio. Tokens, Trainings-Loss 4.4262, gescheitert 0 | dev 1.3502, Blöcke 1795+1171+991+1766, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0000 0.0023 0.0008 0.0000
+  Runde  15,    52 Mio. Tokens, Trainings-Loss 4.3400, gescheitert 0 | dev 1.3257, Blöcke 1795+1171+991+1766, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0058 0.0129 0.0062 0.0042
+  Runde  16,    60 Mio. Tokens, Trainings-Loss 4.3241, gescheitert 0 | dev 1.3235, Blöcke 1795+1171+991+1766, Gewinn der Blöcke gegen ihre Mütter (nats je Token) 0.0069 0.0151 0.0072 0.0051
+  FERTIG n0:13,13+v0>1:13,13+v1:13,13+n0>1:13,13;ziel=6084;teilen=4,6,8,9;plan=2,2,3,4,5,6,8,10,14,18,20,22,26,28,30,30: dev 1.3235, 94.5 Mio. feste Gewichte, je Token benutzt 0.266 Mio. | mit allem 840 ns je Token (lesen 578 = Kern 145 + Wahl 83 + Anwenden 101 + Ausgabe 245, Summen 190, ausrechnen 72; ohne Zwischenmessung, ohne Ordnen), Speicher bisher höchstens 23.7 GB
