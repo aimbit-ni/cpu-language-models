@@ -137,6 +137,20 @@ So some things here may be naive, have been known for a long time under another 
 
 **Don't trust it, verify it.** The code, the logs and the commands are all here.
 
+## Citation
+
+If you use this work, please cite it as:
+
+```bibtex
+@misc{ioannidis2026cpulm,
+  title={CPU Language Models: Language Model Architectures That Learn on a Laptop CPU},
+  author={Ioannidis, Nikolaos},
+  year={2026},
+  publisher={GitHub},
+  howpublished={\url{https://github.com/aimbit-ni/cpu-language-models}},
+}
+```
+
 ## License
 
 The code has the [MIT license](LICENSE). TinyStories is a dataset by Ronen Eldan and Yuanzhi Li with the license CDLA-Sharing-1.0. It is downloaded and not part of
