@@ -143,7 +143,7 @@ If you use this work, please cite it as:
 
 ```bibtex
 @misc{ioannidis2026cpulm,
-  title={CPU Language Models: Language Model Architectures That Learn on a Laptop CPU},
+  title={{CPU} Language Models: Language Model Architectures That Learn on a Laptop {CPU}},
   author={Ioannidis, Nikolaos},
   year={2026},
   publisher={GitHub},
