@@ -57,6 +57,27 @@ per token. Whoever makes the market better earns money, whoever loses it goes ba
 1.777 on the same stories. An economy appears that nobody programmed: the richest 1% of the traders own 61% of all that was earned. The most important
 finding was another one, though: most of the work is done by the attention that all traders share, the traders themselves add 0.09.
 
+### Skipping 99.9% of the vocabulary matrix without changing a word
+
+At every generated token a language model compares its state with one row per word in the vocabulary (here 50,257 rows). Using a geometric cone bound from the
+final layer norm plus a 16-row NEON 8-bit upper bound ([`cone-bound`](cone-bound)), the CPU checks only **48 to 66 full rows out of 50,257** on average and
+skips the remaining **99.87 to 99.91%**. Across four released TinyStories sizes (`1M`, `3M`, `8M`, `33M` — 12 times wider states, no retuned thresholds) and all
+13,004 tokens of the 64 unseen test stories, **all 156,048 top-12 candidates and scores per size match the full FP32 search (100.000%)**, and end-to-end
+1-thread generation speeds up by **1.81x to 3.39x** (`6.86x` to `10.84x` on the vocabulary head itself).
+
+### A real chat and tool-calling engine on a laptop CPU (600–712 tok/s, zero GPU)
+
+To see where a small model that *already* understands multi-turn chat, follow-ups and JSON tool calls sits on the same CPU, [`fast-chat`](fast-chat) runs
+LiquidAI's hybrid short-convolution + grouped-query-attention models (`LFM2.5-230M` and `350M`) in standalone C++20 with 4-bit group-64 NEON kernels and a
+spherical-MIP + hot-anchor output head: **599 end-to-end / 712 decode tokens per second** on an idle M1 Max CPU (`289 decode tok/s` on a single CPU thread even
+under full background load), `11.7 ms` to the first token, zero GPU.
+
+### What broke on the way to 100,000 tokens per second
+
+[`limits`](limits) summarizes **220+ controlled experiments** trying to compile `Qwen3.5-0.8B` and `Qwen3.5-27B` into fast CPU programs, alongside 14 rounds of
+from-scratch `100,000+ tok/s` sparse/state-space prototypes: what actually carried (`96x` fewer bytes at 8 late 27B exits, `18.7% -> 3.6%` self-correcting input
+residual feedback) and the four traps where high `tok/s` or `GB/s` numbers hid zero conversational understanding.
+
 ## What I noticed: agents work better with analogies
 
 AI agents wrote the code and ran the experiments. What I take away from it is less about the models than about the agents:
@@ -115,6 +136,9 @@ nature/              12 ideas from nature, 2 of them with code
     README.md        the idea, the results, how to run it, the limits
     results/         logs of the runs behind the numbers
     ...              more pages: notes, what did not work, the single ideas
+cone-bound/          exact geometric + INT8 cone bound for the vocabulary matrix (1M to 33M)
+fast-chat/           standalone C++20 pure-CPU chat & JSON tool engine for LFM2.5 (600-712 tok/s)
+limits/              what held and what broke across 220+ experiments toward 100,000 tok/s
 ```
 
 The architectures share the data and the test, but no code. So a change to one of them cannot break the results of another. Every architecture brings
@@ -153,5 +177,5 @@ If you use this work, please cite it as:
 
 ## License
 
-The code has the [MIT license](LICENSE). TinyStories is a dataset by Ronen Eldan and Yuanzhi Li with the license CDLA-Sharing-1.0. It is downloaded and not part of
-this repository.
+All code in this repository has the [MIT license](LICENSE). External datasets and model checkpoints used by the scripts are downloaded from Hugging Face and are not
+part of this repository: TinyStories (by Ronen Eldan and Yuanzhi Li, CDLA-Sharing-1.0) and `LiquidAI/LFM2.5` (by Liquid AI, LFM Open License v1.0).

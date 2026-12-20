@@ -1,0 +1,65 @@
+Parity check against Hugging Face FP32:
+  batched prefill vs step-by-step hidden cosine : 1.0000000
+  C++ BlockQ4G64 vs HF FP32 full-logit cosine   : 0.971954
+  top-1 next token : C++='The' vs HF='The' (match=True)
+
+[EN_science] (32 tok | 144.9 ms E2E | 220.9 E2E tok/s | TTFT 47.6 ms)
+The sky is blue because of the scattering of sunlight by the Earth's atmosphere, a process driven by the temperature differences between the sun's surface and the air.
+
+[MultiTurn_followup] (50 tok | 244.3 ms E2E | 204.6 E2E tok/s | TTFT 81.2 ms)
+I don’t have a physical body or a computing power, so I don’t experience the effects of a GPU or any physical interaction. I can’t see, touch, or feel like you are interacting with me! What would you like to discuss?
+
+[MultiTurn_edit] (65 tok | 358.8 ms E2E | 181.1 E2E tok/s | TTFT 131.7 ms)
+Sure! Here's a revised version of the dinner invitation for **Saturdays at 7 PM**:
+
+*"Hey there! I’d love to celebrate with you this Saturday at 7 PM. Let’s make it a special evening together!"*
+
+Let me know if you need any adjustments! 😊
+
+[DE_chat] (91 tok | 366.6 ms E2E | 248.2 E2E tok/s | TTFT 59.2 ms)
+RAM (Random Access Memory) ist eine flache, leere Speicherfläche, die häufig verwendet wird, um auf Daten zuzugreifen, da sie nicht dauerhaft gespeichert wird. Im Falle von SSDs (Solid-State Drives) wird hingegen eine flache, dichte Speicherfläche verwendet, die dauerhaft gespeichert wird, was zu schnelleren und zuverlässigeren Datenzugriffen führt.
+
+[Math_GSM] (84 tok | 366.2 ms E2E | 229.4 E2E tok/s | TTFT 69.8 ms)
+The train travels 60 kilometers per 2.5 kilometers.
+
+\[
+\frac{60 \text{ km/h} \times 2.5 \text{ h}}{1} = \frac{150 \text{ km}} = 150 \text{ kilometers} \text{ is correct}
+\]
+
+Thus, the train travels 150 kilometers.
+
+\[
+\boxed{150}
+\]
+
+[ToolCall_Weather] (31 tok | 219.5 ms E2E | 141.2 E2E tok/s | TTFT 106.6 ms)
+```json
+{
+  "name": "get_weather",
+  "arguments": {
+    "city": "Tokyo
+  }}
+```
+
+[ToolCall_Calendar] (99 tok | 532.4 ms E2E | 186.0 E2E tok/s | TTFT 169.1 ms)
+```json
+{
+  "name": "create_calendar_event",
+  "arguments": {
+    "title": "Project Kickoff Meeting on 2026-05-10 at 14:00",
+    "date": "2026-05-10T14:00:00",
+    "description": "A calendar event for a meeting titled 'Project Kickoff' scheduled for May 10, 2026, at 2:0 PM."
+  }}
+```
+
+[Code_Python] (64 tok | 275.1 ms E2E | 232.7 E2E tok/s | TTFT 53.6 ms)
+```python
+def is_prime(numero):
+    if numero <= 1:
+        return "Not a prime number"
+    for i in range(2, int(math.sqrt(numero) + 1)):
+        if numero % i:
+    return "Not a prime number"
+```
+
+Summary (threads=1, nprobe=16, suffix_k=0, single user, 0 GPU): E2E=205.8 tok/s | Decode=289.2 tok/s | mean_TTFT=89.85 ms | tokens=516

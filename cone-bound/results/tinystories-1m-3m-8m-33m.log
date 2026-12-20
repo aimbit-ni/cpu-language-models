@@ -1,0 +1,71 @@
+================================================================
+Model: TinyStories-1m
+================================================================
+Panel verification (D=64, L=8, stories=64, positions=13004)
+  loss_nats_per_token : 1.9556
+  exact_top12_slots   : 156048 / 156048 (100.000%)
+  compact_i8_tested   : 19862.6 / 50257
+  full_fp32_checked   : 47.7 / 50257 (99.91% full rows skipped)
+  lm_head_us_per_tok  : ref=353.99 us  cone=47.67 us  (7.43x faster head)
+Generation benchmark (D=64, L=8, 24 stories x 3 rounds, 1 CPU thread)
+  identical_stories   : 24 / 24
+  full_fp32_checked   : 49.3 / 50257 rows/step
+  ref_e2e_tok_per_s   : 1959.4
+  cone_e2e_tok_per_s  : 6638.1 (3.39x E2E speedup)
+  lm_head_us_per_step : ref=372.63 us  cone=34.37 us (10.84x faster LM head)
+================================================================
+Model: TinyStories-3m
+================================================================
+Panel verification (D=128, L=8, stories=64, positions=13004)
+  loss_nats_per_token : 1.5184
+  exact_top12_slots   : 156048 / 156048 (100.000%)
+  compact_i8_tested   : 28223.1 / 50257
+  full_fp32_checked   : 50.4 / 50257 (99.90% full rows skipped)
+  lm_head_us_per_tok  : ref=642.06 us  cone=103.15 us  (6.22x faster head)
+Generation benchmark (D=128, L=8, 24 stories x 3 rounds, 1 CPU thread)
+  identical_stories   : 24 / 24
+  full_fp32_checked   : 50.9 / 50257 rows/step
+  ref_e2e_tok_per_s   : 1068.8
+  cone_e2e_tok_per_s  : 2737.5 (2.56x E2E speedup)
+  lm_head_us_per_step : ref=632.47 us  cone=90.64 us (6.98x faster LM head)
+================================================================
+Model: TinyStories-8m
+================================================================
+Panel verification (D=256, L=8, stories=64, positions=13004)
+  loss_nats_per_token : 1.2174
+  exact_top12_slots   : 156048 / 156048 (100.000%)
+  compact_i8_tested   : 29579.0 / 50257
+  full_fp32_checked   : 54.2 / 50257 (99.89% full rows skipped)
+  lm_head_us_per_tok  : ref=1258.93 us  cone=194.68 us  (6.47x faster head)
+Generation benchmark (D=256, L=8, 24 stories x 3 rounds, 1 CPU thread)
+  identical_stories   : 24 / 24
+  full_fp32_checked   : 56.4 / 50257 rows/step
+  ref_e2e_tok_per_s   : 438.8
+  cone_e2e_tok_per_s  : 898.4 (2.05x E2E speedup)
+  lm_head_us_per_step : ref=1291.00 us  cone=187.39 us (6.89x faster LM head)
+================================================================
+Model: TinyStories-33m
+================================================================
+Panel verification (D=768, L=4, stories=64, positions=13004)
+  loss_nats_per_token : 1.0353
+  exact_top12_slots   : 156048 / 156048 (100.000%)
+  compact_i8_tested   : 32142.9 / 50257
+  full_fp32_checked   : 65.5 / 50257 (99.87% full rows skipped)
+  lm_head_us_per_tok  : ref=3663.60 us  cone=562.92 us  (6.51x faster head)
+Generation benchmark (D=768, L=4, 24 stories x 3 rounds, 1 CPU thread)
+  identical_stories   : 24 / 24
+  full_fp32_checked   : 75.1 / 50257 rows/step
+  ref_e2e_tok_per_s   : 136.9
+  cone_e2e_tok_per_s  : 248.4 (1.81x E2E speedup)
+  lm_head_us_per_step : ref=3758.94 us  cone=547.58 us (6.86x faster LM head)
+================================================================
+Sample completion (TinyStories-33M)
+================================================================
+Jack had two apples. His friend had none, so Jack decided to share one with him.
+
+"Here you go, Jack," he said. "This apple is very tasty!"
+
+But as Jack bit into the apple, he noticed something strange.
+
+
+[42 tokens | 164.4 ms | 255.5 tok/s | exact_match_vs_fp32=YES | mean_full_rows=77.6/50257]

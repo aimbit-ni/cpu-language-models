@@ -1,0 +1,50 @@
+Parity check against Hugging Face FP32:
+  batched prefill vs step-by-step hidden cosine : 1.0000000
+  C++ BlockQ4G64 vs HF FP32 full-logit cosine   : 0.973804
+  top-1 next token : C++='The' vs HF='The' (match=True)
+
+[EN_science] (30 tok | 242.5 ms E2E | 123.7 E2E tok/s | TTFT 80.3 ms)
+The sky appears blue during the day due to the scattering of sunlight by the water vapor in the air, which diffracts light rays in all directions.
+
+[MultiTurn_followup] (128 tok | 925.4 ms E2E | 138.3 E2E tok/s | TTFT 144.4 ms)
+You’re right—my primary function is to assist with text-based tasks, and I don’*need* a GPU for this. I can help with:
+
+- Writing and editing text
+- Translating between languages
+- Summarizing information
+- Providing explanations or context
+- Generating creative ideas
+- Helping with coding (e.g., debugging, code reviews)
+
+I don*t* need to run on hardware, so I can work with text, but I don’t have a physical device to power. If you have a different kind of assistance—like a computer, a robot, or a specific
+
+[MultiTurn_edit] (43 tok | 517.7 ms E2E | 83.1 E2E tok/s | TTFT 235.5 ms)
+Sure, here's a short dinner invitation for Saturday at 7 PM:
+
+"Join us for a casual dinner on Saturday at 7:00 PM. Let us know if you can make it!"
+
+[DE_chat] (46 tok | 362.3 ms E2E | 127.0 E2E tok/s | TTFT 93.4 ms)
+RAM ist eine flüssige Speicherfläche, die für die aktuelle Nutzung genutzt wird, während eine SSD eine dauerhafte Speicherfläche ist, die für langfristige Daten und Anwendungen benötigt wird.
+
+[Math_GSM] (57 tok | 474.2 ms E2E | 120.2 E2E tok/s | TTFT 137.3 ms)
+Let's break down the problem step by step:
+
+1. Distance = Speed × Time  
+   Distance = 60 km/h × 2.5 h = 150 km  
+
+2. Final number = Distance  
+
+The final number is \(\boxed{150}\).
+
+[ToolCall_Weather] (23 tok | 311.8 ms E2E | 73.8 E2E tok/s | TTFT 176.2 ms)
+```json
+{"name": "get_weather", "arguments": {"city": "Tokyo"}}```
+
+[ToolCall_Calendar] (43 tok | 527.6 ms E2E | 81.5 E2E tok/s | TTFT 266.5 ms)
+```json
+{"name": "Project Kickoff", "arguments": {"title": "Project Kickoff", "date": "2026-05-10", "time": "14:00"}}```
+
+[Code_Python] (8 tok | 145.7 ms E2E | 54.9 E2E tok/s | TTFT 96.6 ms)
+`def is_prime(n):`
+
+Summary (threads=1, nprobe=16, suffix_k=0, single user, 0 GPU): E2E=107.8 tok/s | Decode=166.4 tok/s | mean_TTFT=153.77 ms | tokens=378

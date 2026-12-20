@@ -1,9 +1,12 @@
 target/
 models/
+build/
 /data/
 __pycache__/
 .venv/
 .DS_Store
 *.swp
 *.dylib
+*.lfmf
+*.tsbin
 .pytest_cache/
