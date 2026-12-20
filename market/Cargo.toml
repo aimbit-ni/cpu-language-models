@@ -4,6 +4,8 @@ version = "0.1.0"
 edition = "2021"
 rust-version = "1.88"
 license = "MIT"
+authors = ["Nikolaos Ioannidis"]
+repository = "https://github.com/aimbit-ni/cpu-language-models"
 description = "Proof of concept: a language model built as a market of traders, trained on the CPU"
 
 # The library holds everything. The program that learns is a small main.rs on top of it, and Python loads the library for the answers (market.py).

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it using the metadata below."
+type: software
+title: "CPU Language Models: Language Model Architectures That Learn on a Laptop CPU"
+authors:
+  - family-names: Ioannidis
+    given-names: Nikolaos
+date-released: "2026-12-20"
+license: MIT
+repository-code: "https://github.com/aimbit-ni/cpu-language-models"
+url: "https://github.com/aimbit-ni/cpu-language-models"
+keywords:
+  - language-models
+  - cpu-inference
+  - apple-silicon
+  - arm-neon
+  - machine-learning
